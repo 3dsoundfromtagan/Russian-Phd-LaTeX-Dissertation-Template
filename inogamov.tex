@@ -4,9 +4,36 @@
 	
 	\hfill
 	
-	\textbf{Ответ:}
-	
-	
+	\begin{columns}
+		\begin{column}{0.52\textwidth}
+			\justifying
+				\textbf{Ответ:} расчёт проводился по следующему алгоритму:
+			\begin{enumerate}
+				\item Задаются модовый состав, $\lambda_1$, $\lambda_2$ и параметры волокна. Варьируется $\lambda_3$, а $\lambda_4$ рассчитывается по закону сохранения энергии:
+				\[
+				1/{\lambda_4}=1/{\lambda_1}+1/{\lambda_2}-1/{\lambda_3}.
+				\]
+				
+				\item Вычисляются $n_\text{eff}$ и $\Delta k$:
+				\[
+				\Delta k = k_1 + k_2 - k_3 - k_4,\qquad
+				k_i = 2\pi\, n_\text{eff}/{\lambda_i}.
+				\]
+				
+				\item Коэффициент усиления определяется по $\Delta k$:
+				\[
+				g_{\text{FWM}}=\sqrt{\left(2\gamma\sqrt{P_1 P_2}\right)^2-\left(\kappa/2\right)^2}\qquad \kappa = \Delta k  + \gamma_1 P_1 + \gamma_2 P_2
+				\]
+				
+			\end{enumerate}
+		\end{column}
+		\begin{column}{0.48\textwidth}
+			\justifying
+		\begin{center}
+			\includegraphics[width=\linewidth]{Dissertation/images/imfwm/phase_sync_kappa}
+		\end{center}
+		\end{column}
+	\end{columns}
 \end{frame}
 
 \begin{frame}
@@ -15,7 +42,8 @@
 	
 	\hfill
 	
-	\textbf{Ответ:}
+	\normalsize
+	\textbf{Ответ:} Скорость формирования решётки квадратичной нелинейной восприимчивости определяется не только особенностями механизма формирования, но и коэффициентов заполнения оптических импульсов. В нашем случае он составляет 1\%, поэтому для непрерывного лазера при прочих равных это время было бы в 100 раз меньше и составило бы десятки минут.
 	
 	
 \end{frame}
@@ -27,6 +55,26 @@
 	\hfill
 	
 	\textbf{Ответ:}
+	
+	Пьезоэлектрическая резонансная ЛК (ПРЛК):
+	
+	\begin{center}
+		\centering
+		\includegraphics[height=1.74cm]{Presentation/images/experimental_setup_RUS_10_04_16.pdf}
+	\end{center}
+	
+	\vspace{-0.5cm}
+	
+	\begin{itemize}
+		\setlength{\itemsep}{0.3em}
+		\item Акустические моды н-о кристаллов возбуждаются внешним РЧ полем (обратный пьезоэффект)
+		
+		\item $T$ определяется по сдвигу частоты мод
+		
+		\item После калибровки сдвиг пересчитывается в $T$
+		
+		\item Даёт среднюю температуру кристалла
+	\end{itemize}
 	
 	
 \end{frame}
