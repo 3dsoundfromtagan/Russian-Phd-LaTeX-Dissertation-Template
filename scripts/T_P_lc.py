@@ -31,10 +31,10 @@ T[mask2] = (Q_bar / Gamma) * np.exp(-Gamma * t[mask2]) * (np.exp(Gamma * t0) - 1
 fig, ax = plt.subplots(figsize=(6, 3)) 
 
 # Рисуем красную кривую температуры (толстую)
-ax.plot(t, T, color='#ff0000', linewidth=4)
+ax.plot(t, T, color='#0000ff', linewidth=4)
 
 # Рисуем синюю линию мощности (толстую)
-ax.plot(t, P, color='#0000ff', linewidth=4)
+ax.plot(t, P, color='#ff0000', linewidth=4)
 
 # --- Настройка осей ---
 # Убираем рамки
@@ -71,10 +71,10 @@ ax.annotate('', xy=(t_end + 0.2, 0), xytext=(t_end - 0.6, 0),
 ax.text(t_end + 0.6, -0.05, 't', fontsize=32)
 
 # --- 4. Подписи ---
-ax.text(t0 * 1.2, max(T) * 0.8, 'T', fontsize=32, color='#ff0000',
+ax.text(t0 * 1.2, max(T) * 0.8, 'T', fontsize=32, color='#0000ff',
         ha='center', va='center')
 
-ax.text(t0 * 0.15, max(T) * 0.8, 'P', fontsize=32, color='#0000ff',
+ax.text(t0 * 0.15, max(T) * 0.8, 'P', fontsize=32, color='#ff0000',
         ha='center', va='center')
 
 ax.set_ylim([0, P0*1.03])

@@ -57,6 +57,8 @@ fig, ax = plt.subplots(figsize=(WIDTH, HEIGHT))
 # C0 (было) - шире, C1 (стало) - уже
 ax.plot(x, sinc2(x / 1.5), color='C0', lw=4) 
 ax.plot(x, sinc2(x*1.6), color='C1', lw=4)
+ax.annotate('', xy=(-1.0, 0.2), xytext=(-3.1, 0.2),
+            arrowprops=dict(arrowstyle='->', color=arrow_color, lw=5, mutation_scale=20))
 ax.annotate('', xy=(1.05, 0.2), xytext=(3.0, 0.2),
             arrowprops=dict(arrowstyle='->', color=arrow_color, lw=5, mutation_scale=20))
 
